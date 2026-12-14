@@ -13,7 +13,7 @@
   display: block;
 }
     </style>
-    <h1>modificato 14:50</h1>
+    <h1>modifica 14:54</h1>
 </head>
 <body>
     <script>
@@ -35,23 +35,27 @@
                     nomeCantante = arrayCantanti[count];
                     riga.appendChild(colonna);
                 }
-                var contenitoreImmagine = document.createElement("div");
-                colonna.appendChild(contenitoreImmagine);
-                var tableContenitore = document.createElement("table");
-                var rigaContenitore1 = document.createElement("tr");
-                var colonnaContenitore1 = document.createElement("td");
-                var rigaContenitore2 = document.createElement("tr");
-                var colonnaContenitore2 = document.createElement("td");
-                contenitoreImmagine.appendChild(tableContenitore);
-                tableContenitore.appendChild(rigaContenitore1);
-                tableContenitore.appendChild(rigaContenitore2);
-                rigaContenitore1.appendChild(colonnaContenitore1);
-                rigaContenitore2.appendChild(colonnaContenitore2);
-                colonnaContenitore2.textContent = arrayCantanti[count];
-                var immagineCantante = document.createElement("img"); 
-                immagineCantante.src = "cantanti/Salmo.jpg";
-                colonnaContenitore1.appendChild(immagineCantante); 
-                count++;
+                if (count <= arrayCantanti.length)
+                {
+                    var contenitoreImmagine = document.createElement("div");
+                    colonna.appendChild(contenitoreImmagine);
+                    var tableContenitore = document.createElement("table");
+                    var rigaContenitore1 = document.createElement("tr");
+                    var colonnaContenitore1 = document.createElement("td");
+                    var rigaContenitore2 = document.createElement("tr");
+                    var colonnaContenitore2 = document.createElement("td");
+                    contenitoreImmagine.appendChild(tableContenitore);
+                    tableContenitore.appendChild(rigaContenitore1);
+                    tableContenitore.appendChild(rigaContenitore2);
+                    rigaContenitore1.appendChild(colonnaContenitore1);
+                    rigaContenitore2.appendChild(colonnaContenitore2);
+                    colonnaContenitore2.textContent = arrayCantanti[count];
+                    var immagineCantante = document.createElement("img"); 
+                    immagineCantante.src = "cantanti/Salmo.jpg";
+                    colonnaContenitore1.appendChild(immagineCantante); 
+                    count++;
+
+                }
             }
         }
         
