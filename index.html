@@ -6,18 +6,35 @@
     <title>Document</title>
     <style>
         h1{background-color: brown;}
-        table{width: 100%; border-collapse:collapse;}
+        table{
+            width: 100%;
+            border-collapse:collapse;
+            }
+        td{
+            /* display: flex; */
+            flex-wrap: wrap;
+        }
+        table div{
+            width: 15vw;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 3.5%;
+        }
         table img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
+            max-width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover; 
+            }
+        
     </style>
-    <h1>modifica 14:56</h1>
+    <h1>modifica 17:35</h1>
+
 </head>
 <body>
     <script>
-        const arrayCantanti = ["Lorna shore", "Marracash", "Imagine dragons", "Bad bunny", "Tayler, the creator", "Fabri fibra", "Salmo", "Mace", "Sayf", "Maneskin", "Celentano", "Muse", "AC/DC", "BoyWithUke", "Dean martina", "Ernia", "De andré", "Frah quintale", "Franco126", "Frank Sinatra", "Geoff Castellucci", "GIMS", "J-ax", "Laufey", "Marino", "Gemitaiz", "Madman", "Mostro", "Kid yugi", "Norman sann", "Soprano", "Kaleo", "System of a down", "Jesto", "Willie peyote", "Slink Kruger", "Ghost", "Marherita", "Adele", "Caparezza", "Slipknot", "Bad omens", "Uomini di mare", "883", "Madame", "Ray Charles", "Louis Armstrong", "The Blues Brothers", "Amy Winehouse", "Patagarri", "Poor man's Poison", "Kendrick Lamar", "Drake", "Lady Gaga", "Mahmood", "Michael Jackson", "Bob Marley", "Bob Dylan", "Elvis Presley", "Seal", "Bilmuri", "Zucchero", "Primo", "Mattak", "Rancore", "Linkin Park", "Neffa", "Coez", "Frankie hi-nrg mc", "Nayt", "Nitro", "Venerus", "Ele A", "izi", "Adri", "Joan Thiele", "Murubuntu", "Mondo Marcio", "Rammstein", "Lacrim", "Nina Zilli", "Led Zeppelin", "Sleep token", "ozzy osburn", "Red Leather"];
+        const arrayCantanti = ["Lorna Shore", "Marracash", "Imagine Dragons", "Bad Bunny", "Tayler, The Creator", "Fabri Fibra", "Salmo", "Mace", "Sayf", "Maneskin", "Celentano", "Muse", "AC-DC", "BoyWithUke", "Dean Martin", "Ernia", "De André", "Frah Quintale", "Franco126", "Frank Sinatra", "Geoff Castellucci", "GIMS", "J-ax", "Laufey", "Marino", "Gemitaiz", "Madman", "Mostro", "Kid Yugi", "Norman sann", "Soprano", "Kaleo", "System of a Down", "Jesto", "Willie Peyote", "Slick Krugers", "Ghost", "Margherita", "Adele", "Caparezza", "Slipknot", "Bad Omens", "Uomini di mare", "883", "Madame", "Ray Charles", "Louis Armstrong", "The Blues Brothers", "Amy Winehouse", "Patagarri", "Poor man's Poison", "Kendrick Lamar", "Drake", "Lady Gaga", "Mahmood", "Michael Jackson", "Bob Marley", "Bob Dylan", "Elvis Presley", "Seal", "Bilmuri", "Zucchero", "Primo Brown", "Mattak", "Rancore", "Linkin Park", "Neffa", "Coez", "Frankie hi-nrg mc", "Nayt", "Nitro", "Venerus", "Ele A", "Izi", "Adri", "Joan Thiele", "Murubutu", "Mondo Marcio", "Rammstein", "Lacrim", "Nina Zilli", "Led Zeppelin", "Sleep token", "Ozzy Osbourne", "Red Leather", "Three Days Grace", "Rio Romeo", "Morad", "Maluma", "Bring me the Horizon", "Architects", "BabyMetal", "Claver Gold", "Imminence", "Brothers Moving", "Danno", "Inoki", "Dua Lipa", "Guè", "Pico", "Gallas", "Witchz", "Ado", "Five Finger Death Punch", "Don Toliver", "Mac DeMarco", "Tame Impala", "Thundercat", "The Weeknd", "ATEEZ", "Stray Kids", "ENHYPEN", "Aespa", "I-dle", "Landmvrks", "Sace6", "Chris Brown", "Tyga", "Victony", "Chase Atlantic", "Pagefourr", "EMMVR", "Carla Prata", "Ferrugem", "Black Vision", "Jutes", "Bull Brigade", "Cup of Joe", "Justin Bieber", "Janine Berdin", "Kryd", "Joji", "Kanye West", "Baby Keem", "Dan Romer", "Infected Mushroom", "Chappell Roan", "Ramin Djawadi", "Xerox", "Barns Courtney", "America"];
         var tablePrincipale = document.createElement("table");
         /* tablePrincipale.style.border = "2px solid black"; */
         document.body.appendChild(tablePrincipale);
@@ -51,7 +68,7 @@
                     rigaContenitore2.appendChild(colonnaContenitore2);
                     colonnaContenitore2.textContent = arrayCantanti[count];
                     var immagineCantante = document.createElement("img"); 
-                    immagineCantante.src = "cantanti/Salmo.jpg";
+                    immagineCantante.src = "cantanti/" + arrayCantanti[count] + ".jpg";
                     colonnaContenitore1.appendChild(immagineCantante); 
                     count++;
 
@@ -60,61 +77,28 @@
         }
         
     </script>
- <!--    <table border="1px black">
-        <tr>
-            <td>
-                <div>
-                    <table>
-                        <tr><td><img src="cantanti/Salmo.jpg" alt=""></td></tr>
-                        <tr><td>Salmo</td></tr>
-                    </table>
-                </div>
-            </td>
-            <td>
-                <div>
-                    <table>
-                        <tr><td><img src="cantanti/Salmo.jpg" alt=""></td></tr>
-                        <tr><td>Lorna shore</td></tr>
-                    </table>
-                </div>
-            </td>
-            <td>
-                <div>
-                    <table>
-                        <tr><td><img src="cantanti/Salmo.jpg" alt=""></td></tr>
-                        <tr><td>Marrakesh</td></tr>
-                    </table>
-                </div>
-            </td>
-            <td>
-                <div>
-                    <table>
-                        <tr><td><img src="cantanti/Salmo.jpg" alt=""></td></tr>
-                        <tr><td>Imagine dragons</td></tr>
-                    </table>
-                </div>
-            </td>
-            <td>
-                <div>
-                    <table>
-                        <tr><td><img src="cantanti/Salmo.jpg" alt=""></td></tr>
-                        <tr><td>Bad bunny
-                        </td></tr>
-                    </table>
-                </div>
-            </td>
-            <td>
-                <div>
-                    <table>
-                        <tr><td><img src="cantanti/Salmo.jpg" alt=""></td></tr>
-                        <tr><td>Tayler, The creator</td></tr>
-                    </table>
-                </div>
-            </td>
-        </tr>
-    </table> -->
 </body>
 <footer>
     <h1>footer</h1>
 </footer>
 </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
