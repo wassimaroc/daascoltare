@@ -16,14 +16,53 @@
     <h1>header</h1>
 </head>
 <body>
-    <h1>body</h1>
-    <table border="1px black">
+    <script>
+        const arrayCantanti = ["Lorna shore", "Marracash", "Imagine dragons", "Bad bunny", "Tayler, the creator", "Fabri fibra", "Salmo", "Mace", "Sayf", "Maneskin", "Celentano", "Muse", "AC/DC", "BoyWithUke", "Dean martina", "Ernia", "De andré", "Frah quintale", "Franco126", "Frank Sinatra", "Geoff Castellucci", "GIMS", "J-ax", "Laufey", "Marino", "Gemitaiz", "Madman", "Mostro", "Kid yugi", "Norman sann", "Soprano", "Kaleo", "System of a down", "Jesto", "Willie peyote", "Slink Kruger", "Ghost", "Marherita", "Adele", "Caparezza", "Slipknot", "Bad omens", "Uomini di mare", "883", "Madame", "Ray Charles", "Louis Armstrong", "The Blues Brothers", "Amy Winehouse", "Patagarri", "Poor man's Poison", "Kendrick Lamar", "Drake", "Lady Gaga", "Mahmood", "Michael Jackson", "Bob Marley", "Bob Dylan", "Elvis Presley", "Seal", "Bilmuri", "Zucchero", "Primo", "Mattak", "Rancore", "Linkin Park", "Neffa", "Coez", "Frankie hi-nrg mc", "Nayt", "Nitro", "Venerus", "Ele A", "izi", "Adri", "Joan Thiele", "Murubuntu", "Mondo Marcio", "Rammstein", "Lacrim", "Nina Zilli", "Led Zeppelin", "Sleep token", "ozzy osburn", "Red Leather"];
+        var tablePrincipale = document.createElement("table");
+        /* tablePrincipale.style.border = "2px solid black"; */
+        document.body.appendChild(tablePrincipale);
+        var count = 0;
+        for (var i=0; i < Math.ceil(arrayCantanti.length / 6); i++)
+        {
+            var riga = document.createElement("tr"); 
+            tablePrincipale.appendChild(riga);
+            for(var j = 0; j <6; j++)
+            {
+                if (count < arrayCantanti.length)
+                {
+                    var colonna = document.createElement("td");
+                    colonna.style.border = "2px solid black";
+                    nomeCantante = arrayCantanti[count];
+                    riga.appendChild(colonna);
+                }
+                var contenitoreImmagine = document.createElement("div");
+                colonna.appendChild(contenitoreImmagine);
+                var tableContenitore = document.createElement("table");
+                var rigaContenitore1 = document.createElement("tr");
+                var colonnaContenitore1 = document.createElement("td");
+                var rigaContenitore2 = document.createElement("tr");
+                var colonnaContenitore2 = document.createElement("td");
+                contenitoreImmagine.appendChild(tableContenitore);
+                tableContenitore.appendChild(rigaContenitore1);
+                tableContenitore.appendChild(rigaContenitore2);
+                rigaContenitore1.appendChild(colonnaContenitore1);
+                rigaContenitore2.appendChild(colonnaContenitore2);
+                colonnaContenitore2.textContent = arrayCantanti[count];
+                var immagineCantante = document.createElement("img"); 
+                immagineCantante.src = "cantanti/Salmo.jpg";
+                colonnaContenitore1.appendChild(immagineCantante); 
+                count++;
+            }
+        }
+        
+    </script>
+ <!--    <table border="1px black">
         <tr>
             <td>
                 <div>
                     <table>
                         <tr><td><img src="cantanti/Salmo.jpg" alt=""></td></tr>
-                        <tr><td>nome cantante</td></tr>
+                        <tr><td>Salmo</td></tr>
                     </table>
                 </div>
             </td>
@@ -31,7 +70,7 @@
                 <div>
                     <table>
                         <tr><td><img src="cantanti/Salmo.jpg" alt=""></td></tr>
-                        <tr><td>nome cantante</td></tr>
+                        <tr><td>Lorna shore</td></tr>
                     </table>
                 </div>
             </td>
@@ -39,7 +78,7 @@
                 <div>
                     <table>
                         <tr><td><img src="cantanti/Salmo.jpg" alt=""></td></tr>
-                        <tr><td>nome cantante</td></tr>
+                        <tr><td>Marrakesh</td></tr>
                     </table>
                 </div>
             </td>
@@ -47,7 +86,7 @@
                 <div>
                     <table>
                         <tr><td><img src="cantanti/Salmo.jpg" alt=""></td></tr>
-                        <tr><td>nome cantante</td></tr>
+                        <tr><td>Imagine dragons</td></tr>
                     </table>
                 </div>
             </td>
@@ -55,7 +94,8 @@
                 <div>
                     <table>
                         <tr><td><img src="cantanti/Salmo.jpg" alt=""></td></tr>
-                        <tr><td>nome cantante</td></tr>
+                        <tr><td>Bad bunny
+                        </td></tr>
                     </table>
                 </div>
             </td>
@@ -63,12 +103,12 @@
                 <div>
                     <table>
                         <tr><td><img src="cantanti/Salmo.jpg" alt=""></td></tr>
-                        <tr><td>nome cantante</td></tr>
+                        <tr><td>Tayler, The creator</td></tr>
                     </table>
                 </div>
             </td>
         </tr>
-    </table>
+    </table> -->
 </body>
 <footer>
     <h1>footer</h1>
